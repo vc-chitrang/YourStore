@@ -1,0 +1,44 @@
+{
+  "sessions": [
+    {
+      "session_id": "94662d23-57f1-412e-85d9-3dd5e21ca569",
+      "timestamp": "2026-03-26T15:05:27",
+      "goal": "Build a production-ready full-stack ecommerce website called YourStore \u2014 a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI",
+      "repo_root": "C:\\Users\\Yash Halari\\Desktop\\AI\\YourStore",
+      "supervisor_command": "claude",
+      "supervisor": {
+        "plan_in": 0,
+        "plan_out": 0,
+        "review_in": 0,
+        "review_out": 0,
+        "subplan_in": 0,
+        "subplan_out": 0,
+        "total_in": 0,
+        "total_out": 0,
+        "total": 0
+      },
+      "aider": {
+        "tasks_executed": 29,
+        "tasks_skipped": 0,
+        "reworks": 0,
+        "subplans_generated": 0
+      },
+      "savings": {
+        "estimated_without_bridge": 145000,
+        "actual_supervisor_tokens": 0,
+        "tokens_saved": 145000,
+        "savings_percent": 100.0,
+        "note": "Without bridge: plan (0 tokens) + 29 tasks \u00d7 5000 direct-coding tokens = 145000"
+      },
+      "elapsed_seconds": 683.3
+    }
+  ],
+  "totals": {
+    "sessions_count": 1,
+    "tasks_executed_total": 29,
+    "supervisor_tokens_total": 0,
+    "tokens_saved_total": 145000,
+    "savings_percent_avg": 100.0,
+    "last_updated": "2026-03-26T15:05:27"
+  }
+}

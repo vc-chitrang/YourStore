@@ -1,0 +1,596 @@
+
+# 2026-03-26 14:55:11.266576
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 1 OF 29 (CREATE)
++Initialize a new Next.js project in the current directory using 'npx create-next-app@latest . --app --tailwind --typescript --eslint --src-dir --import-alias @/* --use-npm --no-git'. After setup, verify that package.json, app/page.tsx, tailwind.config.ts, and tsconfig.json exist. Do not modify any files yet.
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:55:33.982149
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 2 OF 29 (CREATE)
++Install additional frontend dependencies by running: 'npm install zustand axios'. Also run 'npm install @types/node --save-dev'. After install, verify they appear in package.json under dependencies.
++
++ALREADY COMPLETED
++  [1] create package.json, tailwind.config.ts ...
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:55:50.665952
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 3 OF 29 (CREATE)
++Create the file app/globals.css. Replace its content with: import Google Font Poppins via @import url from Google Fonts. Set body font-family to Poppins, sans-serif. Set box-sizing border-box. Add pink spiritual theme CSS variables: --color-primary: #e91e8c; --color-primary-light: #fce4ec; --color-accent: #f48fb1; --color-bg: #fff9fb; --color-text: #2d2d2d. Set background-color of body to var(--color-bg) and color to var(--color-text). Set margin 0 on html and body.
++
++ALREADY COMPLETED
++  [1] create package.json, tailwind.config.ts ...
++  [2] create package.json
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:56:05.247550
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 4 OF 29 (CREATE)
++Create app/layout.tsx. It must: import './globals.css'; export metadata with title 'YourStore', description 'Healing crystals and spiritual products'; return an html element with lang='en', a body with a Children prop rendering via {children}. Use Inter or Poppins from next/font if desired. The layout is the root layout for Next.js App Router.
++
++ALREADY COMPLETED
++  [1] create package.json, tailwind.config.ts ...
++  [2] create package.json
++  [3] create app/globals.css
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:56:20.220805
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 5 OF 29 (CREATE)
++Create components/Navbar.tsx. Requirements: sticky top-0 z-50 navbar. Pink spiritual theme. Left: Logo text 'YourStore' in bold pink. Center: Nav links — Home, Shop, Categories. Right: Search icon, Cart icon (use Unicode or inline SVG for icons, no external icon lib). On mobile: hamburger menu (toggle show/hide nav links). Use Tailwind CSS classes. Export as default.
++
++ALREADY COMPLETED
++  [1] create package.json, tailwind.config.ts ...
++  [2] create package.json
++  [3] create app/globals.css
++  [4] create app/layout.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:56:49.703337
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 6 OF 29 (CREATE)
++Create components/HeroSection.tsx. Requirements: Full-width section with a gradient background (pink-to-purple using Tailwind). Left side text: large headline 'Heal Your Soul, Transform Your Life', subtitle 'Discover handpicked healing crystals curated for love, peace, and abundance.', a pink CTA button 'Shop Now' that links to /products. Right side: a romantic/spiritual crystal image placeholder using a colored div. Mobile first — stack vertically on small screens. Export as default.
++
++ALREADY COMPLETED
++  [1] create package.json, tailwind.config.ts ...
++  [2] create package.json
++  [3] create app/globals.css
++  [4] create app/layout.tsx
++  [5] create components/Navbar.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:57:05.645568
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 7 OF 29 (CREATE)
++Create components/ProductCard.tsx. Props: id (string), name (string), price (number), image (string), category (string). Renders: a card with rounded-2xl, shadow-md, hover:scale-105 transition. Product image at top (use next/image with a placeholder). Product name in bold, category in small pink text, price in dark text. An 'Add to Cart' button in pink. On click, it should call an addToCart function imported from store/cartStore. Export as default.
++
++ALREADY COMPLETED
++  [2] create package.json
++  [3] create app/globals.css
++  [4] create app/layout.tsx
++  [5] create components/Navbar.tsx
++  [6] create components/HeroSection.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:57:21.762370
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 8 OF 29 (CREATE)
++Create store/cartStore.ts using Zustand. Define CartItem interface: id (string), name (string), price (number), image (string), quantity (number). Define CartStore interface: items (CartItem[]), addToCart (item: CartItem) => void, removeFromCart (id: string) => void, clearCart() => void. Implement addToCart to increment quantity if id exists, else push new item. Implement removeFromCart to filter by id. Implement clearCart to reset items to []. Export useCartStore as default using create from zustand.
++
++ALREADY COMPLETED
++  [3] create app/globals.css
++  [4] create app/layout.tsx
++  [5] create components/Navbar.tsx
++  [6] create components/HeroSection.tsx
++  [7] create components/ProductCard.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:57:37.834071
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 9 OF 29 (CREATE)
++Create components/CategorySection.tsx. Define a hardcoded array of 4 categories: {name: 'Crystals', slug: 'crystals', emoji: '💎'}, {name: 'Bracelets', slug: 'bracelets', emoji: '📿'}, {name: 'Mala Beads', slug: 'mala-beads', emoji: '🧿'}, {name: 'Gift Sets', slug: 'gift-sets', emoji: '🎁'}. Render a grid of 4 clickable cards (grid-cols-2 md:grid-cols-4). Each card: pink background, emoji large, category name below. Clicking links to /category/[slug]. Export as default.
++
++ALREADY COMPLETED
++  [4] create app/layout.tsx
++  [5] create components/Navbar.tsx
++  [6] create components/HeroSection.tsx
++  [7] create components/ProductCard.tsx
++  [8] create store/cartStore.ts
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:57:53.603429
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 10 OF 29 (CREATE)
++Create components/Footer.tsx. Sections: Brand (YourStore logo + tagline 'Heal with intention'), Quick Links (Home, Shop, Categories, About), Contact (email: hello@yourstore.in, WhatsApp: +91-XXXXXXXXXX), Social icons (Instagram, Facebook — use Unicode or emoji). Dark pink or deep charcoal background, white text. Copyright line at bottom. Mobile responsive. Export as default.
++
++ALREADY COMPLETED
++  [5] create components/Navbar.tsx
++  [6] create components/HeroSection.tsx
++  [7] create components/ProductCard.tsx
++  [8] create store/cartStore.ts
++  [9] create components/CategorySection.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:58:12.362473
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 11 OF 29 (CREATE)
++Create app/page.tsx (homepage). Import Navbar, HeroSection, CategorySection, ProductCard, Footer. Define a hardcoded array of 6 sample products (id, name, price, image: '/placeholder.jpg', category). Render: <Navbar />, <HeroSection />, <CategorySection />, a section titled 'Featured Products' with a grid of 3 cols (grid-cols-1 sm:grid-cols-2 lg:grid-cols-3) mapping products to <ProductCard />, <Footer />. Export as default.
++
++ALREADY COMPLETED
++  [6] create components/HeroSection.tsx
++  [7] create components/ProductCard.tsx
++  [8] create store/cartStore.ts
++  [9] create components/CategorySection.tsx
++  [10] create components/Footer.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:58:31.166350
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 12 OF 29 (CREATE)
++Create app/cart/page.tsx. Import useCartStore from store/cartStore. Render a page with: Navbar at top. List of cart items (image, name, quantity, price). A quantity increment/decrement control per item. A subtotal calculation. A 'Proceed to Checkout' button linking to /checkout. Show 'Your cart is empty' with a shop link if items array is empty. Use 'use client' directive at top since it uses Zustand. Export as default.
++
++ALREADY COMPLETED
++  [7] create components/ProductCard.tsx
++  [8] create store/cartStore.ts
++  [9] create components/CategorySection.tsx
++  [10] create components/Footer.tsx
++  [11] create app/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:58:47.046869
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 13 OF 29 (CREATE)
++Create backend directory structure. Create the file backend/package.json with: name 'yourstore-backend', version '1.0.0', main 'server.js', scripts: { start: 'node server.js', dev: 'nodemon server.js' }, dependencies: { express, mongoose, cors, dotenv, bcryptjs, jsonwebtoken, razorpay, cloudinary, multer }. Then create backend/.env.example with placeholders: MONGO_URI=, JWT_SECRET=, RAZORPAY_KEY_ID=, RAZORPAY_KEY_SECRET=, CLOUDINARY_CLOUD_NAME=, CLOUDINARY_API_KEY=, CLOUDINARY_API_SECRET=, PORT=5000.
++
++ALREADY COMPLETED
++  [8] create store/cartStore.ts
++  [9] create components/CategorySection.tsx
++  [10] create components/Footer.tsx
++  [11] create app/page.tsx
++  [12] create app/cart/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:59:02.070046
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 14 OF 29 (CREATE)
++Create backend/config/db.js. Import mongoose and dotenv. Define and export async function connectDB() that calls mongoose.connect(process.env.MONGO_URI) and console.logs 'MongoDB connected' on success or throws error on failure.
++
++ALREADY COMPLETED
++  [9] create components/CategorySection.tsx
++  [10] create components/Footer.tsx
++  [11] create app/page.tsx
++  [12] create app/cart/page.tsx
++  [13] create backend/package.json, backend/.env.example
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:59:14.330990
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 15 OF 29 (CREATE)
++Create backend/models/User.js. Use mongoose Schema. Fields: name (String, required), email (String, required, unique), password (String, required, minlength 6), role (String, enum: ['user','admin'], default: 'user'), createdAt (Date, default: Date.now). Export mongoose.model('User', userSchema).
++
++ALREADY COMPLETED
++  [10] create components/Footer.tsx
++  [11] create app/page.tsx
++  [12] create app/cart/page.tsx
++  [13] create backend/package.json, backend/.env.example
++  [14] create backend/config/db.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:59:29.360606
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 16 OF 29 (CREATE)
++Create backend/models/Product.js. Fields: name (String, required), description (String), price (Number, required), images ([String]), category (String, required), stock (Number, default: 0), createdAt (Date, default: Date.now). Export mongoose.model('Product', productSchema).
++
++ALREADY COMPLETED
++  [11] create app/page.tsx
++  [12] create app/cart/page.tsx
++  [13] create backend/package.json, backend/.env.example
++  [14] create backend/config/db.js
++  [15] create backend/models/User.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:59:43.162494
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 17 OF 29 (CREATE)
++Create backend/models/Order.js. Fields: userId (ObjectId, ref: 'User', required), items ([{ productId: ObjectId, name: String, price: Number, quantity: Number }]), totalPrice (Number, required), status (String, enum: ['pending','paid','shipped','delivered'], default: 'pending'), paymentId (String), createdAt (Date, default: Date.now). Export mongoose.model('Order', orderSchema).
++
++ALREADY COMPLETED
++  [12] create app/cart/page.tsx
++  [13] create backend/package.json, backend/.env.example
++  [14] create backend/config/db.js
++  [15] create backend/models/User.js
++  [16] create backend/models/Product.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 14:59:58.294852
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 18 OF 29 (CREATE)
++Create backend/middlewares/auth.js. Import jwt and dotenv. Export middleware function 'protect' that: reads Authorization header expecting 'Bearer <token>', verifies with jwt.verify using JWT_SECRET, attaches decoded userId to req.user, calls next() on success, responds 401 with {message: 'Not authorized'} on failure.
++
++ALREADY COMPLETED
++  [13] create backend/package.json, backend/.env.example
++  [14] create backend/config/db.js
++  [15] create backend/models/User.js
++  [16] create backend/models/Product.js
++  [17] create backend/models/Order.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:00:11.799405
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 19 OF 29 (CREATE)
++Create backend/controllers/authController.js. Import User model, bcryptjs, jsonwebtoken. Export two functions: (1) register — POST handler: check if email exists, hash password with bcrypt saltRounds 10, create User, return JWT token with userId payload signed with JWT_SECRET expiry 7d, respond 201 {token, user: {id, name, email, role}}; (2) login — POST handler: find user by email, compare password with bcrypt, if match respond 200 {token, user}, else respond 401 {message: 'Invalid credentials'}.
++
++ALREADY COMPLETED
++  [14] create backend/config/db.js
++  [15] create backend/models/User.js
++  [16] create backend/models/Product.js
++  [17] create backend/models/Order.js
++  [18] create backend/middlewares/auth.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:00:32.381714
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 20 OF 29 (CREATE)
++Create backend/controllers/productController.js. Export functions: (1) getProducts — GET all products from Product model, respond 200 with array; (2) getProductById — GET Product by req.params.id, respond 200 or 404 {message: 'Product not found'}; (3) createProduct — POST (admin only), create new Product from req.body, respond 201 with created product.
++
++ALREADY COMPLETED
++  [15] create backend/models/User.js
++  [16] create backend/models/Product.js
++  [17] create backend/models/Order.js
++  [18] create backend/middlewares/auth.js
++  [19] create backend/controllers/authController.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:00:49.682137
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 21 OF 29 (CREATE)
++Create backend/controllers/orderController.js. Export functions: (1) createOrder — POST: receive items[], totalPrice from req.body, create new Order with userId from req.user, respond 201 with order; (2) getUserOrders — GET: find all Orders where userId equals req.user, respond 200 with array.
++
++ALREADY COMPLETED
++  [16] create backend/models/Product.js
++  [17] create backend/models/Order.js
++  [18] create backend/middlewares/auth.js
++  [19] create backend/controllers/authController.js
++  [20] create backend/controllers/productController.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:01:04.733022
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 22 OF 29 (CREATE)
++Create backend/routes/authRoutes.js. Import express Router, import register and login from authController. Define: POST /register → register, POST /login → login. Export router. Create backend/routes/productRoutes.js. Import Router, getProducts, getProductById, createProduct from productController, protect middleware. Define: GET / → getProducts, GET /:id → getProductById, POST / → protect + createProduct. Export router. Create backend/routes/orderRoutes.js. Import Router, createOrder, getUserOrders, protect. Define: POST / → protect + createOrder, GET /user → protect + getUserOrders. Export router.
++
++ALREADY COMPLETED
++  [17] create backend/models/Order.js
++  [18] create backend/middlewares/auth.js
++  [19] create backend/controllers/authController.js
++  [20] create backend/controllers/productController.js
++  [21] create backend/controllers/orderController.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:01:19.789702
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 23 OF 29 (CREATE)
++Create backend/server.js. Import express, cors, dotenv (call dotenv.config()), connectDB from config/db, authRoutes, productRoutes, orderRoutes. Call connectDB(). Create express app. Use cors(), express.json() middleware. Mount routes: /api/auth → authRoutes, /api/products → productRoutes, /api/orders → orderRoutes. Add a root GET / route returning {message: 'YourStore API running'}. Listen on process.env.PORT or 5000. Console log 'Server running on port ...'.
++
++ALREADY COMPLETED
++  [18] create backend/middlewares/auth.js
++  [19] create backend/controllers/authController.js
++  [20] create backend/controllers/productController.js
++  [21] create backend/controllers/orderController.js
++  [22] create backend/routes/authRoutes.js, backend/routes/productRoutes.js ...
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:01:34.198876
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 24 OF 29 (CREATE)
++Create lib/api.ts in the frontend. Import axios. Export a single axios instance named 'api' with baseURL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'. Add a request interceptor that reads token from localStorage (key 'token') and adds Authorization: Bearer <token> header if present. Export api as default.
++
++ALREADY COMPLETED
++  [19] create backend/controllers/authController.js
++  [20] create backend/controllers/productController.js
++  [21] create backend/controllers/orderController.js
++  [22] create backend/routes/authRoutes.js, backend/routes/productRoutes.js ...
++  [23] create backend/server.js
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:03:08.583665
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 25 OF 29 (CREATE)
++Create app/products/page.tsx. Mark as 'use client'. Import useEffect, useState from react. Import api from lib/api. On mount, fetch GET /api/products and store result in state. Render: Navbar, a page title 'All Products', a search input (filter by name client-side), a category filter dropdown, a grid (grid-cols-2 md:grid-cols-3 lg:grid-cols-4) of ProductCards. Show loading spinner while fetching. Export as default.
++
++ALREADY COMPLETED
++  [20] create backend/controllers/productController.js
++  [21] create backend/controllers/orderController.js
++  [22] create backend/routes/authRoutes.js, backend/routes/productRoutes.js ...
++  [23] create backend/server.js
++  [24] create lib/api.ts
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:03:27.828028
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 26 OF 29 (CREATE)
++Create app/products/[id]/page.tsx. Mark as 'use client'. Import useEffect, useState, useParams from react/next. Fetch GET /api/products/:id on mount. Render: Navbar, product image (large, full-width on mobile), product name (h1), price, description with emotional tone, 'Add to Cart' button using useCartStore, a static Reviews section (3 hardcoded review cards with stars, name, comment). Footer at bottom. Export as default.
++
++ALREADY COMPLETED
++  [21] create backend/controllers/orderController.js
++  [22] create backend/routes/authRoutes.js, backend/routes/productRoutes.js ...
++  [23] create backend/server.js
++  [24] create lib/api.ts
++  [25] create app/products/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:03:45.367062
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 27 OF 29 (CREATE)
++Create app/auth/login/page.tsx and app/auth/register/page.tsx. Both must be 'use client'. Login page: email + password inputs, submit calls POST /api/auth/login via api, stores returned token in localStorage('token'), redirects to / using useRouter. Register page: name + email + password inputs, submit calls POST /api/auth/register, stores token, redirects to /. Both pages must be styled with centered card layout, pink border/button theme, form validation (required fields). Export as default.
++
++ALREADY COMPLETED
++  [22] create backend/routes/authRoutes.js, backend/routes/productRoutes.js ...
++  [23] create backend/server.js
++  [24] create lib/api.ts
++  [25] create app/products/page.tsx
++  [26] create app/products/[id]/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:04:17.481329
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 27 OF 29 (CREATE)
++Create app/auth/login/page.tsx and app/auth/register/page.tsx. Both must be 'use client'. Login page: email + password inputs, submit calls POST /api/auth/login via api, stores returned token in localStorage('token'), redirects to / using useRouter. Register page: name + email + password inputs, submit calls POST /api/auth/register, stores token, redirects to /. Both pages must be styled with centered card layout, pink border/button theme, form validation (required fields). Export as default.
++
++ALREADY COMPLETED
++  [22] create backend/routes/authRoutes.js, backend/routes/productRoutes.js ...
++  [23] create backend/server.js
++  [24] create lib/api.ts
++  [25] create app/products/page.tsx
++  [26] create app/products/[id]/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:04:50.387998
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 28 OF 29 (CREATE)
++Create app/checkout/page.tsx as 'use client'. Render: Navbar, order summary (list items from useCartStore), a form with fields: Full Name, Email, Address, City, PIN Code. A 'Place Order' button that: POSTs to /api/orders with items and totalPrice, on success clears cart using clearCart() from useCartStore, shows a success message 'Order placed successfully!'. Style with pink theme, card layout. Export as default.
++
++ALREADY COMPLETED
++  [23] create backend/server.js
++  [24] create lib/api.ts
++  [25] create app/products/page.tsx
++  [26] create app/products/[id]/page.tsx
++  [27] create app/auth/login/page.tsx, app/auth/register/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:05:16.371455
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 29 OF 29 (CREATE)
++Create a root README.md in the project directory. Include: Project name 'YourStore', description, Tech stack table (Frontend: Next.js + Tailwind + Zustand; Backend: Node.js + Express + MongoDB), Setup instructions: (1) 'npm install' in root, (2) 'npm install' in backend/, (3) copy backend/.env.example to backend/.env and fill values, (4) 'npm run dev' for frontend, (5) 'node backend/server.js' for backend. List all API endpoints. Add a note about Razorpay and Cloudinary env setup.
++
++ALREADY COMPLETED
++  [24] create lib/api.ts
++  [25] create app/products/page.tsx
++  [26] create app/products/[id]/page.tsx
++  [27] create app/auth/login/page.tsx, app/auth/register/page.tsx
++  [28] create app/checkout/page.tsx
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code
+
+# 2026-03-26 15:06:48.062365
++GOAL
++Build a production-ready full-stack ecommerce website called YourStore — a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI
++
++TASK 1 OF 29 (CREATE)
++Initialize a new Next.js project in the current directory using 'npx create-next-app@latest . --app --tailwind --typescript --eslint --src-dir --import-alias @/* --use-npm --no-git'. After setup, verify that package.json, app/page.tsx, tailwind.config.ts, and tsconfig.json exist. Do not modify any files yet.
++
++RULES
++  - Only write to the task files listed — do not create extra files
++  - Do not ask questions or request clarification — implement directly
++  - Do not write TODO/stub placeholders — write complete working code
++  - Do not remove existing unrelated code

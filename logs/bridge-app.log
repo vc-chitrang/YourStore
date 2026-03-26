@@ -1,0 +1,123 @@
+2026-03-26 14:54:04 | INFO | bridge_app | Bridge starting — repo: C:\Users\Yash Halari\Desktop\AI\YourStore
+2026-03-26 14:54:04 | INFO | bridge_app | Loaded idea file: C:\Users\Yash Halari\Desktop\AI\YourStore\Project_Idea.md
+2026-03-26 14:54:04 | INFO | bridge_app | Bridge running in AUTO-APPROVE mode — mechanical validation only, no external supervisor AI.
+2026-03-26 14:54:04 | INFO | bridge_app | Pre-flight checks passed.
+2026-03-26 14:54:04 | INFO | bridge_app | No project knowledge yet — will create after this run.
+2026-03-26 14:54:04 | INFO | bridge_app | Validator: detected project type 'unknown'
+2026-03-26 14:54:04 | INFO | bridge_app | Loaded 29 task(s) from plan file
+2026-03-26 14:54:46 | INFO | bridge_app | Task 1 — attempt 1/3 — files: package.json, tailwind.config.ts, tsconfig.json, app/page.tsx, app/layout.tsx
+2026-03-26 14:55:27 | INFO | bridge_app | Task 1: mechanical checks passed — auto-approved
+2026-03-26 14:55:27 | INFO | bridge_app | Task 2 — attempt 1/3 — files: package.json
+2026-03-26 14:55:44 | INFO | bridge_app | Task 2: mechanical checks passed — auto-approved
+2026-03-26 14:55:44 | INFO | bridge_app | Task 3 — attempt 1/3 — files: app/globals.css
+2026-03-26 14:55:58 | INFO | bridge_app | Task 3: mechanical checks passed — auto-approved
+2026-03-26 14:55:58 | INFO | bridge_app | Task 4 — attempt 1/3 — files: app/layout.tsx
+2026-03-26 14:56:13 | INFO | bridge_app | Task 4: mechanical checks passed — auto-approved
+2026-03-26 14:56:13 | INFO | bridge_app | Task 5 — attempt 1/3 — files: components/Navbar.tsx
+2026-03-26 14:56:43 | INFO | bridge_app | Task 5: mechanical checks passed — auto-approved
+2026-03-26 14:56:43 | INFO | bridge_app | Task 6 — attempt 1/3 — files: components/HeroSection.tsx
+2026-03-26 14:56:59 | INFO | bridge_app | Task 6: mechanical checks passed — auto-approved
+2026-03-26 14:56:59 | INFO | bridge_app | Task 7 — attempt 1/3 — files: components/ProductCard.tsx
+2026-03-26 14:57:15 | INFO | bridge_app | Task 7: mechanical checks passed — auto-approved
+2026-03-26 14:57:15 | INFO | bridge_app | Task 8 — attempt 1/3 — files: store/cartStore.ts
+2026-03-26 14:57:31 | INFO | bridge_app | Task 8: mechanical checks passed — auto-approved
+2026-03-26 14:57:31 | INFO | bridge_app | Task 9 — attempt 1/3 — files: components/CategorySection.tsx
+2026-03-26 14:57:47 | INFO | bridge_app | Task 9: mechanical checks passed — auto-approved
+2026-03-26 14:57:47 | INFO | bridge_app | Task 10 — attempt 1/3 — files: components/Footer.tsx
+2026-03-26 14:58:06 | INFO | bridge_app | Task 10: mechanical checks passed — auto-approved
+2026-03-26 14:58:06 | INFO | bridge_app | Task 11 — attempt 1/3 — files: app/page.tsx
+2026-03-26 14:58:25 | INFO | bridge_app | Task 11: mechanical checks passed — auto-approved
+2026-03-26 14:58:25 | INFO | bridge_app | Task 12 — attempt 1/3 — files: app/cart/page.tsx
+2026-03-26 14:58:40 | INFO | bridge_app | Task 12: mechanical checks passed — auto-approved
+2026-03-26 14:58:40 | INFO | bridge_app | Task 13 — attempt 1/3 — files: backend/package.json, backend/.env.example
+2026-03-26 14:58:56 | INFO | bridge_app | Task 13: mechanical checks passed — auto-approved
+2026-03-26 14:58:56 | INFO | bridge_app | Task 14 — attempt 1/3 — files: backend/config/db.js
+2026-03-26 14:59:08 | INFO | bridge_app | Task 14: mechanical checks passed — auto-approved
+2026-03-26 14:59:08 | INFO | bridge_app | Task 15 — attempt 1/3 — files: backend/models/User.js
+2026-03-26 14:59:23 | INFO | bridge_app | Task 15: mechanical checks passed — auto-approved
+2026-03-26 14:59:23 | INFO | bridge_app | Task 16 — attempt 1/3 — files: backend/models/Product.js
+2026-03-26 14:59:37 | INFO | bridge_app | Task 16: mechanical checks passed — auto-approved
+2026-03-26 14:59:37 | INFO | bridge_app | Task 17 — attempt 1/3 — files: backend/models/Order.js
+2026-03-26 14:59:52 | INFO | bridge_app | Task 17: mechanical checks passed — auto-approved
+2026-03-26 14:59:52 | INFO | bridge_app | Task 18 — attempt 1/3 — files: backend/middlewares/auth.js
+2026-03-26 15:00:05 | INFO | bridge_app | Task 18: mechanical checks passed — auto-approved
+2026-03-26 15:00:05 | INFO | bridge_app | Task 19 — attempt 1/3 — files: backend/controllers/authController.js
+2026-03-26 15:00:24 | INFO | bridge_app | Task 19: mechanical checks passed — auto-approved
+2026-03-26 15:00:24 | INFO | bridge_app | Task 20 — attempt 1/3 — files: backend/controllers/productController.js
+2026-03-26 15:00:43 | INFO | bridge_app | Task 20: mechanical checks passed — auto-approved
+2026-03-26 15:00:43 | INFO | bridge_app | Task 21 — attempt 1/3 — files: backend/controllers/orderController.js
+2026-03-26 15:00:58 | INFO | bridge_app | Task 21: mechanical checks passed — auto-approved
+2026-03-26 15:00:58 | INFO | bridge_app | Task 22 — attempt 1/3 — files: backend/routes/authRoutes.js, backend/routes/productRoutes.js, backend/routes/orderRoutes.js
+2026-03-26 15:01:13 | INFO | bridge_app | Task 22: mechanical checks passed — auto-approved
+2026-03-26 15:01:13 | INFO | bridge_app | Task 23 — attempt 1/3 — files: backend/server.js
+2026-03-26 15:01:27 | INFO | bridge_app | Task 23: mechanical checks passed — auto-approved
+2026-03-26 15:01:27 | INFO | bridge_app | Task 24 — attempt 1/3 — files: lib/api.ts
+2026-03-26 15:03:01 | INFO | bridge_app | Task 24: mechanical checks passed — auto-approved
+2026-03-26 15:03:01 | INFO | bridge_app | Task 25 — attempt 1/3 — files: app/products/page.tsx
+2026-03-26 15:03:20 | INFO | bridge_app | Task 25: mechanical checks passed — auto-approved
+2026-03-26 15:03:20 | INFO | bridge_app | Task 26 — attempt 1/3 — files: app/products/[id]/page.tsx
+2026-03-26 15:03:38 | INFO | bridge_app | Task 26: mechanical checks passed — auto-approved
+2026-03-26 15:03:38 | INFO | bridge_app | Task 27 — attempt 1/3 — files: app/auth/login/page.tsx, app/auth/register/page.tsx
+2026-03-26 15:04:10 | WARNING | bridge_app | Task 27: Aider wrote 0-byte file(s): app/auth/login/page.tsx, app/auth/register/page.tsx — treating as failure
+2026-03-26 15:04:11 | INFO | bridge_app | Task 27 — attempt 2/3 — files: app/auth/login/page.tsx, app/auth/register/page.tsx
+2026-03-26 15:04:43 | INFO | bridge_app | Task 27: mechanical checks passed — auto-approved
+2026-03-26 15:04:43 | INFO | bridge_app | Task 28 — attempt 1/3 — files: app/checkout/page.tsx
+2026-03-26 15:05:10 | INFO | bridge_app | Task 28: mechanical checks passed — auto-approved
+2026-03-26 15:05:10 | INFO | bridge_app | Task 29 — attempt 1/3 — files: README.md
+2026-03-26 15:05:27 | INFO | bridge_app | Task 29: mechanical checks passed — auto-approved
+2026-03-26 15:05:27 | INFO | bridge_app | Project knowledge updated: 34 files now registered
+2026-03-26 15:05:27 | INFO | bridge_app | Token usage: 0 supervisor tokens used, ~145000 saved (100.0%) — saved to C:\Users\Yash Halari\Desktop\AI\YourStore\bridge_progress\token_log.json
+2026-03-26 15:05:27 | INFO | bridge_app | Bridge run completed — 29 task(s) executed, 0 skipped, 683.3s total
+2026-03-26 15:06:41 | INFO | bridge_app | Bridge starting — repo: C:\Users\Yash Halari\Desktop\AI\YourStore
+2026-03-26 15:06:41 | INFO | bridge_app | Loaded idea file: C:\Users\Yash Halari\Desktop\AI\YourStore\Project_Idea.md
+2026-03-26 15:06:41 | INFO | bridge_app | Bridge running in AUTO-APPROVE mode — mechanical validation only, no external supervisor AI.
+2026-03-26 15:06:41 | INFO | bridge_app | Pre-flight checks passed.
+2026-03-26 15:06:41 | INFO | bridge_app | Project knowledge loaded: 34 files registered, 22 features done
+2026-03-26 15:06:41 | INFO | bridge_app | Validator: detected project type 'typescript'
+2026-03-26 15:06:41 | INFO | bridge_app | Loaded 29 task(s) from plan file
+2026-03-26 15:06:41 | INFO | bridge_app | Task 1 — attempt 1/3 — files: package.json, tailwind.config.ts, tsconfig.json, app/page.tsx, app/layout.tsx
+2026-03-26 15:07:06 | ERROR | bridge_app | Bridge run failed after 24.9s: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "D:\Chitrang_ViitorCloud\R&D\codex-aider-bridge-app\main.py", line 640, in main
+    task_diff = execute_task_with_review(
+        task, config, supervisor, selector,
+        runner, diff_collector, validator, logger,
+        aider_context=aider_context,
+    )
+  File "D:\Chitrang_ViitorCloud\R&D\codex-aider-bridge-app\main.py", line 317, in execute_task_with_review
+    validation_result = validator.validate(current_task, selected_files.all_paths)
+  File "D:\Chitrang_ViitorCloud\R&D\codex-aider-bridge-app\validator\validator.py", line 92, in validate
+    syntax = self._check_syntax(task.id, file_paths)
+  File "D:\Chitrang_ViitorCloud\R&D\codex-aider-bridge-app\validator\validator.py", line 149, in _check_syntax
+    return self._check_typescript_syntax(task_id, file_paths)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Chitrang_ViitorCloud\R&D\codex-aider-bridge-app\validator\validator.py", line 412, in _check_typescript_syntax
+    result = subprocess.run(
+        ["tsc", "--noEmit", "--skipLibCheck"],
+    ...<6 lines>...
+        timeout=_SYNTAX_TIMEOUT_SECONDS,
+    )
+  File "C:\Users\Yash Halari\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yash Halari\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yash Halari\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified

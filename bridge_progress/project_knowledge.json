@@ -1,0 +1,250 @@
+{
+  "project": {
+    "name": "YourStore",
+    "type": "",
+    "language": "",
+    "summary": "Build a production-ready full-stack ecommerce website called YourStore \u2014 a spiritual crystal store with Next.js frontend, Node.js/Express backend, MongoDB database, JWT auth, Razorpay payments, and Tailwind CSS UI",
+    "repo_root": "C:\\Users\\Yash Halari\\Desktop\\AI\\YourStore",
+    "first_seen": "2026-03-26",
+    "last_updated": "2026-03-26"
+  },
+  "files": {
+    "package.json": {
+      "role": "Initialize a new Next.js project in the current directory using 'npx create-next-app@latest .",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "tailwind.config.ts": {
+      "role": "Initialize a new Next.js project in the current directory using 'npx create-next-app@latest .",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "tsconfig.json": {
+      "role": "Initialize a new Next.js project in the current directory using 'npx create-next-app@latest .",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/page.tsx": {
+      "role": "Initialize a new Next.js project in the current directory using 'npx create-next-app@latest .",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/layout.tsx": {
+      "role": "Initialize a new Next.js project in the current directory using 'npx create-next-app@latest .",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/globals.css": {
+      "role": "Create the file app/globals.css.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "components/Navbar.tsx": {
+      "role": "Requirements: sticky top-0 z-50 navbar.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "components/HeroSection.tsx": {
+      "role": "Requirements: Full-width section with a gradient background (pink-to-purple using Tailwind).",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "components/ProductCard.tsx": {
+      "role": "Props: id (string), name (string), price (number), image (string), category (string).",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "store/cartStore.ts": {
+      "role": "using Zustand.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "components/CategorySection.tsx": {
+      "role": "Define a hardcoded array of 4 categories: {name: 'Crystals', slug: 'crystals', emoji: '\ud83d\udc8e'}, {name: 'Bracelets', slug: 'bracelets', emoji: '\ud83d\udcff'}, {name: 'Mala Beads', slug: 'mala-beads', emoji: '\ud83e\uddff'},...",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "components/Footer.tsx": {
+      "role": "Sections: Brand (YourStore logo + tagline 'Heal with intention'), Quick Links (Home, Shop, Categories, About), Contact (email: hello@yourstore.in, WhatsApp: +91-XXXXXXXXXX), Social icons (Instagram,...",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/cart/page.tsx": {
+      "role": "Import useCartStore from store/cartStore.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/package.json": {
+      "role": "Create backend directory structure.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/.env.example": {
+      "role": "Create backend directory structure.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/config/db.js": {
+      "role": "Import mongoose and dotenv.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/models/User.js": {
+      "role": "Use mongoose Schema.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/models/Product.js": {
+      "role": "Fields: name (String, required), description (String), price (Number, required), images ([String]), category (String, required), stock (Number, default: 0), createdAt (Date, default: Date.now).",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/models/Order.js": {
+      "role": "Fields: userId (ObjectId, ref: 'User', required), items ([{ productId: ObjectId, name: String, price: Number, quantity: Number }]), totalPrice (Number, required), status (String, enum:...",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/middlewares/auth.js": {
+      "role": "Import jwt and dotenv.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/controllers/authController.js": {
+      "role": "Import User model, bcryptjs, jsonwebtoken.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/controllers/productController.js": {
+      "role": "Export functions: (1) getProducts \u2014 GET all products from Product model, respond 200 with array; (2) getProductById \u2014 GET Product by req.params.id, respond 200 or 404 {message: 'Product not found'};...",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/controllers/orderController.js": {
+      "role": "Export functions: (1) createOrder \u2014 POST: receive items[], totalPrice from req.body, create new Order with userId from req.user, respond 201 with order; (2) getUserOrders \u2014 GET: find all Orders where...",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/routes/authRoutes.js": {
+      "role": "Import express Router, import register and login from authController.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/routes/productRoutes.js": {
+      "role": "Import express Router, import register and login from authController.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/routes/orderRoutes.js": {
+      "role": "Import express Router, import register and login from authController.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "backend/server.js": {
+      "role": "Import express, cors, dotenv (call dotenv.config()), connectDB from config/db, authRoutes, productRoutes, orderRoutes.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "lib/api.ts": {
+      "role": "in the frontend.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/products/page.tsx": {
+      "role": "Mark as 'use client'.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/products/[id]/page.tsx": {
+      "role": "Mark as 'use client'.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/auth/login/page.tsx": {
+      "role": "and app/auth/register/page.tsx.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/auth/register/page.tsx": {
+      "role": "and app/auth/register/page.tsx.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "app/checkout/page.tsx": {
+      "role": "as 'use client'.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    },
+    "README.md": {
+      "role": "Create a root README.md in the project directory.",
+      "task_type": "create",
+      "last_modified": "2026-03-26",
+      "created": "2026-03-26"
+    }
+  },
+  "patterns": [],
+  "features_done": [
+    "package",
+    "globals",
+    "layout",
+    "Navbar",
+    "HeroSection",
+    "ProductCard",
+    "cartStore",
+    "CategorySection",
+    "Footer",
+    "page",
+    "db",
+    "User",
+    "Product",
+    "Order",
+    "auth",
+    "authController",
+    "productController",
+    "orderController",
+    "authRoutes",
+    "server",
+    "api",
+    "README"
+  ],
+  "suggested_next": [],
+  "runs": [
+    {
+      "date": "2026-03-26",
+      "goal": "Build a production-ready full-stack ecommerce website called YourStore \u2014 a spiritual crystal store with Next.js frontend, Node.js/Express backend, Mon",
+      "tasks_completed": 29
+    }
+  ]
+}
